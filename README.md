@@ -2,7 +2,7 @@
 
 Dashboard interativo desenvolvido em **Power BI** para acompanhamento completo dos custos reais de manutenção, revisões e depreciação de um **Mitsubishi ASX 2011/12 2.0 CVT 4x2 (Gasolina)** no período de **2022 a 2026**.
 
-![Preview do Dashboard](./imagens/dashboard-visao-geral.png)
+![Preview do Dashboard](./dashboard-visao-geral.png)
 
 ## 🎯 Objetivo do Projeto
 Transformar registros reais de oficinas, peças e revisões em indicadores estratégicos de **TCO (Total Cost of Ownership)**, respondendo:
